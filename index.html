@@ -87,6 +87,12 @@ section{padding:84px 0}
 
 #free{background:#fff}
 #free .card{background:var(--paper)}
+.dl-card:hover{transform:none}
+.dl-btns{display:flex;gap:10px;margin-top:10px;flex-wrap:wrap}
+.dl{flex:1;text-align:center;font:700 17px Fredoka,sans-serif;background:var(--green);color:#fff;text-decoration:none;padding:12px 14px;border-radius:999px;transition:transform .15s}
+.dl:hover{transform:translateY(-2px)}
+.dl-note{color:var(--ink-soft);font-size:13px;margin-top:6px}
+
 
 .steps{counter-reset:s}
 .step{background:#fff;border-radius:24px;padding:28px;text-align:center;box-shadow:0 2px 0 var(--line)}
@@ -217,22 +223,32 @@ footer a{color:var(--ink-soft)}
       <p>Trace every letter from A to Z, then whole words from apple to zebra. Free to download, no catch.</p>
     </div>
     <div class="grid g2">
-      <a class="card" href="https://payhip.com/b/5cTAQ">
+      <div class="card dl-card">
         <div class="img"><img src="assets/img/free-letters.webp" alt="Letter tracing sheets A to Z with Penny" loading="lazy" width="900" height="675"></div>
         <div class="body">
           <h3>Letter Tracing A–Z</h3>
           <p>26 pages: capital and small letters, with dotted lines to follow.</p>
-          <div class="row"><span class="tag-free">FREE ✏️</span><span class="go">Download →</span></div>
+          <div class="row"><span class="tag-free">FREE ✏️</span></div>
+          <div class="dl-btns">
+            <a class="dl" href="assets/dl/penny-letter-tracing-US-Letter.pdf" download data-goatcounter-click="dl-letter-us-letter" data-goatcounter-title="Free letter US Letter">⬇ US Letter</a>
+            <a class="dl" href="assets/dl/penny-letter-tracing-A4.pdf" download data-goatcounter-click="dl-letter-a4" data-goatcounter-title="Free letter A4">⬇ A4</a>
+          </div>
+          <small class="dl-note">Instant PDF, no sign-up. US Letter = USA/Canada · A4 = everywhere else.</small>
         </div>
-      </a>
-      <a class="card" href="https://payhip.com/b/Ibk0F">
+      </div>
+      <div class="card dl-card">
         <div class="img"><img src="assets/img/free-words.webp" alt="Word tracing sheets from apple to zebra" loading="lazy" width="900" height="675"></div>
         <div class="body">
           <h3>Word Tracing: Apple to Zebra</h3>
           <p>26 pages: one simple word for every letter, with a picture.</p>
-          <div class="row"><span class="tag-free">FREE ✏️</span><span class="go">Download →</span></div>
+          <div class="row"><span class="tag-free">FREE ✏️</span></div>
+          <div class="dl-btns">
+            <a class="dl" href="assets/dl/penny-word-tracing-US-Letter.pdf" download data-goatcounter-click="dl-word-us-letter" data-goatcounter-title="Free word US Letter">⬇ US Letter</a>
+            <a class="dl" href="assets/dl/penny-word-tracing-A4.pdf" download data-goatcounter-click="dl-word-a4" data-goatcounter-title="Free word A4">⬇ A4</a>
+          </div>
+          <small class="dl-note">Instant PDF, no sign-up. US Letter = USA/Canada · A4 = everywhere else.</small>
         </div>
-      </a>
+      </div>
     </div>
   </div>
 </section>
@@ -311,5 +327,6 @@ footer a{color:var(--ink-soft)}
     <span>Questions? Reach us on <a href="https://www.instagram.com/learnwith_penny/">Instagram</a> · Secure checkout by <a href="https://payhip.com/LearnWithPenny">Payhip</a></span>
   </div>
 </footer>
+<script data-goatcounter="https://learnwithpenny.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
